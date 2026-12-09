@@ -1,0 +1,8 @@
+{
+  "archive": "examples/run.tar.gz",
+  "verdict": "GAPS",
+  "files_checked": 4,
+  "problems": [
+    "ref refund-note.txt: missing at archive time"
+  ]
+}

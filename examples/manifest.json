@@ -1,0 +1,25 @@
+{
+  "created": "2026-12-09T03:28:58.763637Z",
+  "trace_sha256": "07132a0d9b39bd021c2039b749079a9e1ae4c7dad11fa0c4566d002187fafc4b",
+  "files": [
+    {
+      "path": "evidence/deploy-log.txt",
+      "sha256": "ee23ccb2c97e82d6c6896184c01aae89285ba097f430534c0ebdc3abbe879870",
+      "bytes": 71
+    },
+    {
+      "path": "evidence/summary-chart.svg",
+      "sha256": "0eadafdfa6fcac755fe08fcc4595c946f80aeb468440269f93692524fc222aea",
+      "bytes": 171
+    },
+    {
+      "path": "evidence/voice-note.txt",
+      "sha256": "76be7b863d31fcb05d126f8517585853356dc6638dd240f0e9e8993972d03f0a",
+      "bytes": 52
+    }
+  ],
+  "missing": [
+    "refund-note.txt"
+  ],
+  "unsafe": []
+}

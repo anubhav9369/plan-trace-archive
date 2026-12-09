@@ -1,0 +1,8 @@
+{"step_id": "s1", "ts": "2026-12-08T03:30:00Z", "modality": "text", "kind": "propose", "ref": null, "note": "Propose: deploy the summary service to staging"}
+{"step_id": "s1", "ts": "2026-12-08T03:31:00Z", "modality": "text", "kind": "note", "ref": "deploy-log.txt", "note": "Deploy log attached: 42 lines, no errors"}
+{"step_id": "s1", "ts": "2026-12-08T03:32:00Z", "modality": "image", "kind": "evidence", "ref": "summary-chart.svg", "note": "Summary chart after deploy"}
+{"step_id": "s2", "ts": "2026-12-08T03:33:00Z", "modality": "audio", "kind": "note", "ref": "voice-note.txt", "note": "Voice note: staging looks right, approve"}
+{"step_id": "s2", "ts": "2026-12-08T03:34:00Z", "modality": "text", "kind": "approve", "ref": null, "note": "Approved by reviewer"}
+{"step_id": "s2", "ts": "2026-12-08T03:35:00Z", "modality": "text", "kind": "send", "ref": null, "note": "Send approval summary to the team list"}
+{"step_id": "s3", "ts": "2026-12-09T03:30:00Z", "modality": "text", "kind": "note", "ref": "refund-note.txt", "note": "Next morning: refund correction, evidence file was never saved"}
+{"step_id": "s3", "ts": "2026-12-09T03:31:00Z", "modality": "text", "kind": "approve", "ref": null, "note": "Refund correction approved"}

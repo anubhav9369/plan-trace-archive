@@ -1,0 +1,10 @@
+{
+  "archive": "examples/run.tar.gz",
+  "events": 8,
+  "files": 3,
+  "missing": [
+    "refund-note.txt"
+  ],
+  "unsafe": [],
+  "verdict": "GAPS"
+}

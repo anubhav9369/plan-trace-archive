@@ -1,0 +1,2 @@
+deploy log, 42 lines, no errors
+staging: summary service up, health OK
